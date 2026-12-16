@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-preset="science-bio">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>GEOCK–MiroFish Bridge — Hanish Chowdary N</title>
+  <link rel="canonical" href="https://hanishchow.github.io/geock-mirofish-bridge/" />
+  <meta name="author" content="Hanish Chowdary N" />
+  <meta name="description" content="XGBoost scoring over ECFP4+MACCS+FCFP4 fingerprints (CASF-2016 R=0.731), plus PDB/ChEMBL-guided docking and 7-step n8n analysis." />
+  <meta name="theme-color" content="#f6f1e7" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hanish Chowdary — Projects" />
+  <meta property="og:title" content="GEOCK–MiroFish Bridge — GEOCK and BioCore" />
+  <meta property="og:description" content="XGBoost scoring over ECFP4+MACCS+FCFP4 fingerprints (CASF-2016 R=0.731), plus PDB/ChEMBL-guided docking and 7-step n8n analysis." />
+  <meta property="og:url" content="https://hanishchow.github.io/geock-mirofish-bridge/" />
+  <meta property="og:image" content="https://hanishchow.github.io/projects/assets/og/geock-and-biocore.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="GEOCK–MiroFish Bridge architecture and overview card" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GEOCK–MiroFish Bridge — GEOCK and BioCore" />
+  <meta name="twitter:description" content="XGBoost scoring over ECFP4+MACCS+FCFP4 fingerprints (CASF-2016 R=0.731), plus PDB/ChEMBL-guided docking and 7-step n8n analysis." />
+  <meta name="twitter:image" content="https://hanishchow.github.io/projects/assets/og/geock-and-biocore.png" />
+
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&f[]=gambarino@400&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "GEOCK\u2013MiroFish Bridge",
+  "description": "Flask bridge connecting RCSB PDB/ChEMBL target scouting, constrained docking campaigns, and MiroFish multi-agent simulations.",
+  "url": "https://hanishchow.github.io/geock-mirofish-bridge/",
+  "codeRepository": "https://github.com/Hanishchow/geock-mirofish-bridge",
+  "author": {
+    "@type": "Person",
+    "name": "Hanish Chowdary N",
+    "url": "https://hanishchow.github.io/"
+  },
+  "isPartOf": "https://hanishchow.github.io/projects/geock-and-biocore/"
+}
+  </script>
+</head>
+<body>
+  <header class="top-chrome" aria-label="Primary navigation">
+    <div class="top-chrome__inner">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a class="crumb-link pressable" href="https://hanishchow.github.io/projects/">← All Projects</a>
+        <span class="type-mono" aria-hidden="true">/</span>
+        <span class="type-mono">Science / Bio</span>
+      </nav>
+      <div class="top-actions" data-gh-repo="geock-mirofish-bridge">
+        <span class="crumb-link" data-gh-stars hidden aria-label="GitHub Stars"></span>
+        <a class="pill-btn pressable" href="https://github.com/Hanishchow/geock-mirofish-bridge" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+        <a class="pill-btn pill-btn--primary pressable" href="https://hanishchow.github.io/projects/geock-and-biocore/">Full Case Study →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section data-reveal>
+      <div class="eyebrow-row type-mono">
+        <span>REPO SHOWCASE · SCIENCE / BIO · TARGET SCOUTING</span>
+        <span class="status-chip"><span class="status-dot" aria-hidden="true"></span>Bridge + 72 Unit Tests</span>
+      </div>
+      <h1 class="hero-title">GEOCK–MiroFish Bridge</h1>
+      <p class="hero-lead">Flask bridge connecting RCSB PDB/ChEMBL target scouting, constrained docking campaigns, and MiroFish multi-agent simulations.</p>
+
+      <div class="cta-row">
+        <a class="pill-btn pill-btn--primary pressable" href="https://hanishchow.github.io/projects/geock-and-biocore/">View Full Case Study on Portfolio →</a>
+        <a class="pill-btn pressable" href="https://github.com/Hanishchow/geock-mirofish-bridge" target="_blank" rel="noopener noreferrer">Inspect Source on GitHub ↗</a>
+        
+        <a class="pill-btn pressable" href="https://hanishchow.github.io/projects/">All 19 Projects</a>
+      </div>
+
+      <aside class="honest-banner" aria-label="Verification and honest status disclosures">
+        <div class="honest-banner__head type-mono">Verification &amp; Honest Status</div>
+        <ul>
+          <li>Stubs docking results cleanly when the private core geock engine package is not installed locally.</li>
+          <li>Private geock engine source and weights remain unpublished.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="diagram-stage" data-reveal aria-label="Architecture diagram">
+      <div class="diagram-stage__bar type-mono">
+        <span>System Architecture</span>
+        <span>Hanishchow/geock-mirofish-bridge</span>
+      </div>
+      <svg class="diagram-svg" viewBox="0 0 880 310" role="img" aria-label="GEOCK-MiroFish Bridge Topology">
+          <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent)" />
+          </marker>
+          </defs>
+          <rect x="1" y="1" width="878" height="308" rx="10" fill="var(--bg-elevated)" stroke="var(--border-subtle)" />
+          <text x="24" y="30" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="11" letter-spacing="1.4">GEOCK-MIROFISH BRIDGE · PDB/CHEMBL GUIDED DISCOVERY</text>
+          <line x1="221" y1="131" x2="258" y2="131" stroke="var(--accent)" stroke-width="1.8" marker-end="url(#arrow)" />
+          <text x="240" y="125" text-anchor="middle" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">Priors</text>
+          <line x1="472" y1="131" x2="506" y2="131" stroke="var(--accent)" stroke-width="1.8" marker-end="url(#arrow)" />
+          <text x="489" y="125" text-anchor="middle" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">Bounds</text>
+          <line x1="685" y1="131" x2="716" y2="131" stroke="var(--accent)" stroke-width="1.8" marker-end="url(#arrow)" />
+          <text x="700" y="125" text-anchor="middle" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">Report</text>
+          <rect x="26" y="94" width="195" height="74" rx="8" fill="var(--bg-surface)" stroke="var(--border-subtle)" stroke-width="1.2" />
+          <text x="40" y="122" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="14" font-weight="600">WebScout</text>
+          <text x="40" y="143" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="10.5">RCSB PDB + ChEMBL (7d)</text>
+          <rect x="262" y="94" width="210" height="74" rx="8" fill="var(--bg-surface)" stroke="var(--accent)" stroke-width="2" />
+          <text x="276" y="122" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="14" font-weight="600">Pocket + Constraints</text>
+          <text x="276" y="143" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="10.5">Centroids · pChEMBL priors</text>
+          <rect x="510" y="94" width="175" height="74" rx="8" fill="var(--bg-surface)" stroke="var(--border-subtle)" stroke-width="1.2" />
+          <text x="524" y="122" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="14" font-weight="600">Stage 1–5 Dock</text>
+          <text x="524" y="143" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="10.5">Python + Rust lib.rs</text>
+          <rect x="720" y="94" width="136" height="74" rx="8" fill="var(--bg-surface)" stroke="var(--accent)" stroke-width="2" />
+          <text x="734" y="122" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="14" font-weight="600">Zep Writer</text>
+          <text x="734" y="143" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="10.5">MiroFish Graph</text>
+          </svg>
+    </section>
+
+    <section class="spec-grid" data-reveal aria-label="Repository specifications">
+      <div class="spec-cell">
+        <div class="spec-cell__label type-mono">Role &amp; Scope</div>
+        <div class="spec-cell__val">Simulation Bridge Repo</div>
+      </div>
+      <div class="spec-cell">
+        <div class="spec-cell__label type-mono">Verified Status</div>
+        <div class="spec-cell__val">Tested (72 Unit Tests)</div>
+      </div>
+      <div class="spec-cell">
+        <div class="spec-cell__label type-mono">Core Stack</div>
+        <div class="spec-cell__val">Python · Flask · Rust (lib.rs)</div>
+      </div>
+      <div class="spec-cell">
+        <div class="spec-cell__label type-mono">License</div>
+        <div class="spec-cell__val">MIT</div>
+      </div>
+    </section>
+
+    <div class="modules">
+      <section class="module-card" data-reveal>
+        <div class="type-mono">01 · Problem &amp; Constraint</div>
+        <h2>Why This Exists</h2>
+        <p>Blind molecular docking ignores known crystal pockets and experimental ChEMBL priors, while standalone scoring tools do not feed multi-agent discovery narratives.</p>
+      </section>
+
+      <section class="module-card" data-reveal>
+        <div class="type-mono">02 · System Architecture</div>
+        <h2>How GEOCK–MiroFish Bridge Works</h2>
+        <p>Runs a 5-stage pipeline (stage1_sampling through stage5_score) backed by web_scout.py (7-day cached RCSB PDB &amp; ChEMBL lookups), pocket_detector.py, guided_dock.py, and zep_docking_writer.py for MiroFish agent reports.</p>
+        <div class="chip-row">
+          <span class="chip">Python</span>
+          <span class="chip">Flask</span>
+          <span class="chip">RCSB PDB</span>
+          <span class="chip">ChEMBL</span>
+          <span class="chip">Rust</span>
+          <span class="chip">MiroFish</span>
+        </div>
+      </section>
+
+      <section class="module-card" data-reveal>
+        <div class="type-mono">03 · Technical Highlights &amp; Verification</div>
+        <h2>Key Engineering Details</h2>
+        <ul class="highlights-list">
+          <li><strong>PDB &amp; ChEMBL prior scouting:</strong> Extracts binding-site centroids, torsion constraints, and pChEMBL ΔG priors before candidate generation.</li>
+          <li><strong>72 automated unit tests:</strong> Covers bridge contracts, scouting stages, and integration hooks via test_bridge.py and test_integration.py.</li>
+          <li><strong>Multi-stage generative modules:</strong> Includes VAE/Hopfield/GNN/SOM exploratory stages alongside Rust scoring bindings (lib.rs).</li>
+        </ul>
+      </section>
+
+      <section class="inspector" data-inspector data-reveal aria-label="Interactive architecture inspector">
+        <div class="type-mono" style="margin-bottom:0.75rem;">Interactive Spec Inspector</div>
+        <div class="tab-bar" role="tablist">
+          <div class="tab-indicator" aria-hidden="true"></div>
+          <button class="tab-btn pressable" role="tab" data-tab="t0" aria-selected="true">5-Stage Flow</button>
+          <button class="tab-btn pressable" role="tab" data-tab="t1" aria-selected="false">Fallback Mode</button>
+        </div>
+        <div class="tab-panel" role="tabpanel" data-panel="t0" >
+          <p>From target scouting to constrained docking and Zep graph serialization.</p>
+          <pre>WebScout (PDB + ChEMBL, 7d cache) -&gt; pocket_detector.py
+  -&gt; stage1..5 (sampling -&gt; cluster -&gt; generate -&gt; refine -&gt; score)
+  -&gt; zep_docking_writer.py -&gt; MiroFish Agent Report</pre>
+        </div>
+        <div class="tab-panel" role="tabpanel" data-panel="t1" hidden>
+          <p>Designed to run integration checks even without private geock installed.</p>
+          <pre>When private geock package is absent:
+  guided_dock.py / engine.py switch to deterministic stub scores
+  preserving pipeline contracts for CI &amp; 72 unit tests.</pre>
+        </div>
+      </section>
+
+      <section class="module-card" data-reveal>
+        <div class="type-mono">04 · Related Ecosystem Links</div>
+        <h2>Connected Repositories &amp; Live Sites</h2>
+        <div class="repo-links-grid">
+          <a class="repo-link-card pressable" href="https://hanishchow.github.io/geock-docking-research/" target="_blank" rel="noopener noreferrer"><span>geock-docking-research</span><span class="type-mono">↗</span></a>
+          <a class="repo-link-card pressable" href="https://hanishchow.github.io/Biocore-agent/" target="_blank" rel="noopener noreferrer"><span>Biocore-agent</span><span class="type-mono">↗</span></a>
+          <a class="repo-link-card pressable" href="https://hanishchow.github.io/Biocore-v2/" target="_blank" rel="noopener noreferrer"><span>Biocore-v2 (Live App)</span><span class="type-mono">↗</span></a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer-pager" data-reveal>
+      <a class="pill-btn pressable" href="https://hanishchow.github.io/projects/">← Back to Projects Hub</a>
+      <a class="pill-btn pill-btn--primary pressable" href="https://hanishchow.github.io/projects/geock-and-biocore/">Open GEOCK and BioCore Case Study →</a>
+      <a class="pill-btn pressable" href="https://hanishchow.github.io/">hanishchow.dev</a>
+    </footer>
+  </main>
+
+  <script type="module" src="spring.js"></script>
+</body>
+</html>
